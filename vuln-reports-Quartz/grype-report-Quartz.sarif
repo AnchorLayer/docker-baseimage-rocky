@@ -1732,27 +1732,6 @@
               }
             },
             {
-              "id": "CVE-2026-87864-curl",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-87864 low vulnerability for curl package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in curl. When curl is configured to perform carriage return and line feed (CRLF) conversion during an Internet Message Access Protocol (IMAP) append operation, it incorrectly reports the raw input size rather than the expanded byte count. Because the receiving server only reads the advertised length as message data, it interprets the remaining overflow bytes as subsequent commands. An attacker capable of supplying message data with line breaks can exploit this issue to execute unauthorized IMAP commands within an authenticated session."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-87864",
-              "help": {
-                "text": "Vulnerability CVE-2026-87864\nSeverity: low\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-87864](https://access.redhat.com/security/cve/CVE-2026-87864)",
-                "markdown": "**Vulnerability CVE-2026-87864**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | curl  | 8.12.1-6.el10  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-87864](https://access.redhat.com/security/cve/CVE-2026-87864)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
-                ],
-                "security-severity": "3.7"
-              }
-            },
-            {
               "id": "CVE-2026-87863-libcurl",
               "name": "RpmMatcherExactIndirectMatch",
               "shortDescription": {
@@ -1769,6 +1748,27 @@
               "properties": {
                 "purls": [
                   "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "3.7"
+              }
+            },
+            {
+              "id": "CVE-2026-87864-curl",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-87864 low vulnerability for curl package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in curl. When curl is configured to perform carriage return and line feed (CRLF) conversion during an Internet Message Access Protocol (IMAP) append operation, it incorrectly reports the raw input size rather than the expanded byte count. Because the receiving server only reads the advertised length as message data, it interprets the remaining overflow bytes as subsequent commands. An attacker capable of supplying message data with line breaks can exploit this issue to execute unauthorized IMAP commands within an authenticated session."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-87864",
+              "help": {
+                "text": "Vulnerability CVE-2026-87864\nSeverity: low\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-87864](https://access.redhat.com/security/cve/CVE-2026-87864)",
+                "markdown": "**Vulnerability CVE-2026-87864**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | curl  | 8.12.1-6.el10  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-87864](https://access.redhat.com/security/cve/CVE-2026-87864)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
                 ],
                 "security-severity": "3.7"
               }
@@ -1792,6 +1792,48 @@
                   "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
                 ],
                 "security-severity": "3.7"
+              }
+            },
+            {
+              "id": "CVE-2026-3783-curl",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-3783 medium vulnerability for curl package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in curl. When an OAuth2 bearer token is used for an HTTP(S) transfer that redirects to a second URL, curl could unintentionally leak the token. This occurs if the second hostname has entries in the `.netrc` file, allowing the bearer token intended for the first host to be sent to the redirected host. This information disclosure could allow an attacker to gain unauthorized access."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-3783",
+              "help": {
+                "text": "Vulnerability CVE-2026-3783\nSeverity: medium\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)",
+                "markdown": "**Vulnerability CVE-2026-3783**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | curl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "5.7"
+              }
+            },
+            {
+              "id": "CVE-2026-3783-libcurl",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-3783 medium vulnerability for libcurl package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in curl. When an OAuth2 bearer token is used for an HTTP(S) transfer that redirects to a second URL, curl could unintentionally leak the token. This occurs if the second hostname has entries in the `.netrc` file, allowing the bearer token intended for the first host to be sent to the redirected host. This information disclosure could allow an attacker to gain unauthorized access."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-3783",
+              "help": {
+                "text": "Vulnerability CVE-2026-3783\nSeverity: medium\nPackage: libcurl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)",
+                "markdown": "**Vulnerability CVE-2026-3783**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libcurl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "5.7"
               }
             },
             {
@@ -1879,69 +1921,6 @@
               }
             },
             {
-              "id": "CVE-2026-3783-curl",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-3783 medium vulnerability for curl package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in curl. When an OAuth2 bearer token is used for an HTTP(S) transfer that redirects to a second URL, curl could unintentionally leak the token. This occurs if the second hostname has entries in the `.netrc` file, allowing the bearer token intended for the first host to be sent to the redirected host. This information disclosure could allow an attacker to gain unauthorized access."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-3783",
-              "help": {
-                "text": "Vulnerability CVE-2026-3783\nSeverity: medium\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)",
-                "markdown": "**Vulnerability CVE-2026-3783**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | curl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
-                ],
-                "security-severity": "5.7"
-              }
-            },
-            {
-              "id": "CVE-2026-3783-libcurl",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-3783 medium vulnerability for libcurl package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in curl. When an OAuth2 bearer token is used for an HTTP(S) transfer that redirects to a second URL, curl could unintentionally leak the token. This occurs if the second hostname has entries in the `.netrc` file, allowing the bearer token intended for the first host to be sent to the redirected host. This information disclosure could allow an attacker to gain unauthorized access."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-3783",
-              "help": {
-                "text": "Vulnerability CVE-2026-3783\nSeverity: medium\nPackage: libcurl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)",
-                "markdown": "**Vulnerability CVE-2026-3783**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libcurl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-3783](https://access.redhat.com/security/cve/CVE-2026-3783)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
-                ],
-                "security-severity": "5.7"
-              }
-            },
-            {
-              "id": "CVE-2026-4426-libarchive",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-4426 medium vulnerability for libarchive package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in libarchive. An Undefined Behavior vulnerability exists in the zisofs decompression logic, caused by improper validation of a field (`pz_log2_bs`) read from ISO9660 Rock Ridge extensions. A remote attacker can exploit this by supplying a specially crafted ISO file. This can lead to incorrect memory allocation and potential application crashes, resulting in a denial-of-service (DoS) condition."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-4426",
-              "help": {
-                "text": "Vulnerability CVE-2026-4426\nSeverity: medium\nPackage: libarchive\nVersion: 3.7.7-11.el10_2\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-4426](https://access.redhat.com/security/cve/CVE-2026-4426)",
-                "markdown": "**Vulnerability CVE-2026-4426**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libarchive  | 3.7.7-11.el10_2  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-4426](https://access.redhat.com/security/cve/CVE-2026-4426)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/libarchive@3.7.7-11.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=libarchive-3.7.7-11.el10_2.src.rpm"
-                ],
-                "security-severity": "6.5"
-              }
-            },
-            {
               "id": "CVE-2026-3784-curl",
               "name": "RpmMatcherExactDirectMatch",
               "shortDescription": {
@@ -1981,6 +1960,48 @@
                   "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
                 ],
                 "security-severity": "6.5"
+              }
+            },
+            {
+              "id": "CVE-2026-4426-libarchive",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-4426 medium vulnerability for libarchive package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in libarchive. An Undefined Behavior vulnerability exists in the zisofs decompression logic, caused by improper validation of a field (`pz_log2_bs`) read from ISO9660 Rock Ridge extensions. A remote attacker can exploit this by supplying a specially crafted ISO file. This can lead to incorrect memory allocation and potential application crashes, resulting in a denial-of-service (DoS) condition."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-4426",
+              "help": {
+                "text": "Vulnerability CVE-2026-4426\nSeverity: medium\nPackage: libarchive\nVersion: 3.7.7-11.el10_2\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-4426](https://access.redhat.com/security/cve/CVE-2026-4426)",
+                "markdown": "**Vulnerability CVE-2026-4426**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libarchive  | 3.7.7-11.el10_2  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-4426](https://access.redhat.com/security/cve/CVE-2026-4426)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/libarchive@3.7.7-11.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=libarchive-3.7.7-11.el10_2.src.rpm"
+                ],
+                "security-severity": "6.5"
+              }
+            },
+            {
+              "id": "CVE-2026-119378-sqlite-libs",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-119378 medium vulnerability for sqlite-libs package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in SQLite. A use-after-free vulnerability in the R-Tree extension allows an attacker to cause a Denial of Service (DoS) by convincing a user or service to process a specially crafted database. By manipulating internal shadow tables used by the extension, the application improperly accesses previously freed memory during index operations, causing the process to crash."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-119378",
+              "help": {
+                "text": "Vulnerability CVE-2026-119378\nSeverity: medium\nPackage: sqlite-libs\nVersion: 3.46.1-6.el10_2\nFix Version: 0:3.46.1-7.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-119378](https://access.redhat.com/security/cve/CVE-2026-119378)",
+                "markdown": "**Vulnerability CVE-2026-119378**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | sqlite-libs  | 3.46.1-6.el10_2  | 0:3.46.1-7.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-119378](https://access.redhat.com/security/cve/CVE-2026-119378)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
+                ],
+                "security-severity": "5.5"
               }
             },
             {
@@ -2422,6 +2443,27 @@
                   "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
                 ],
                 "security-severity": "8.1"
+              }
+            },
+            {
+              "id": "CVE-2026-119373-sqlite-libs",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-119373 high vulnerability for sqlite-libs package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in SQLite. A heap-based buffer overflow exists in the Full-Text Search 5 (FTS5) extension during the merging of prefix document lists. An attacker capable of inserting negative row identifiers into a configured table and executing a prefix search query can cause data to be written beyond allocated memory. This issue can lead to memory corruption, resulting in application crashes, a Denial of Service (DoS), or potentially arbitrary code execution."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-119373",
+              "help": {
+                "text": "Vulnerability CVE-2026-119373\nSeverity: high\nPackage: sqlite-libs\nVersion: 3.46.1-6.el10_2\nFix Version: 0:3.46.1-7.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-119373](https://access.redhat.com/security/cve/CVE-2026-119373)",
+                "markdown": "**Vulnerability CVE-2026-119373**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| high  | sqlite-libs  | 3.46.1-6.el10_2  | 0:3.46.1-7.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-119373](https://access.redhat.com/security/cve/CVE-2026-119373)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
+                ],
+                "security-severity": "7.0"
               }
             },
             {
@@ -3118,48 +3160,6 @@
               }
             },
             {
-              "id": "CVE-2026-84786-openssl-fips-provider",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-84786 medium vulnerability for openssl-fips-provider package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in OpenSSL. When a Transport Layer Security (TLS) client configured with DNS-based Authentication of Named Entities (DANE) processes an unusual combination of certificates and TLSA records, a null pointer dereference can occur. A remote attacker or malicious server can exploit this condition to crash the client application, resulting in a Denial of Service (DoS)."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-84786",
-              "help": {
-                "text": "Vulnerability CVE-2026-84786\nSeverity: medium\nPackage: openssl-fips-provider\nVersion: 1:3.5.9-1.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)",
-                "markdown": "**Vulnerability CVE-2026-84786**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | openssl-fips-provider  | 1:3.5.9-1.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/openssl-fips-provider@3.5.9-1.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026epoch=1\u0026upstream=openssl-3.5.9-1.el10_3.src.rpm"
-                ],
-                "security-severity": "5.9"
-              }
-            },
-            {
-              "id": "CVE-2026-84786-openssl-libs",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-84786 medium vulnerability for openssl-libs package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in OpenSSL. When a Transport Layer Security (TLS) client configured with DNS-based Authentication of Named Entities (DANE) processes an unusual combination of certificates and TLSA records, a null pointer dereference can occur. A remote attacker or malicious server can exploit this condition to crash the client application, resulting in a Denial of Service (DoS)."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-84786",
-              "help": {
-                "text": "Vulnerability CVE-2026-84786\nSeverity: medium\nPackage: openssl-libs\nVersion: 1:3.5.9-1.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)",
-                "markdown": "**Vulnerability CVE-2026-84786**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | openssl-libs  | 1:3.5.9-1.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/openssl-libs@3.5.9-1.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026epoch=1\u0026upstream=openssl-3.5.9-1.el10_3.src.rpm"
-                ],
-                "security-severity": "5.9"
-              }
-            },
-            {
               "id": "CVE-2026-121482-openssl-fips-provider",
               "name": "RpmMatcherExactIndirectMatch",
               "shortDescription": {
@@ -3199,48 +3199,6 @@
                   "pkg:rpm/rocky/openssl-libs@3.5.9-1.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026epoch=1\u0026upstream=openssl-3.5.9-1.el10_3.src.rpm"
                 ],
                 "security-severity": "5.3"
-              }
-            },
-            {
-              "id": "CVE-2026-1965-curl",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-1965 medium vulnerability for curl package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in curl. When an application uses libcurl to make multiple Negotiate-authenticated HTTP or HTTPS requests to the same server with different credentials, libcurl may incorrectly reuse an existing connection. This logical error can cause a subsequent request to be sent using the authentication of a previous user, leading to an authentication bypass."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-1965",
-              "help": {
-                "text": "Vulnerability CVE-2026-1965\nSeverity: medium\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)",
-                "markdown": "**Vulnerability CVE-2026-1965**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | curl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
-                ],
-                "security-severity": "6.8"
-              }
-            },
-            {
-              "id": "CVE-2026-1965-libcurl",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-1965 medium vulnerability for libcurl package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in curl. When an application uses libcurl to make multiple Negotiate-authenticated HTTP or HTTPS requests to the same server with different credentials, libcurl may incorrectly reuse an existing connection. This logical error can cause a subsequent request to be sent using the authentication of a previous user, leading to an authentication bypass."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-1965",
-              "help": {
-                "text": "Vulnerability CVE-2026-1965\nSeverity: medium\nPackage: libcurl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)",
-                "markdown": "**Vulnerability CVE-2026-1965**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libcurl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
-                ],
-                "security-severity": "6.8"
               }
             },
             {
@@ -3286,6 +3244,48 @@
               }
             },
             {
+              "id": "CVE-2026-84786-openssl-fips-provider",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-84786 medium vulnerability for openssl-fips-provider package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in OpenSSL. When a Transport Layer Security (TLS) client configured with DNS-based Authentication of Named Entities (DANE) processes an unusual combination of certificates and TLSA records, a null pointer dereference can occur. A remote attacker or malicious server can exploit this condition to crash the client application, resulting in a Denial of Service (DoS)."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-84786",
+              "help": {
+                "text": "Vulnerability CVE-2026-84786\nSeverity: medium\nPackage: openssl-fips-provider\nVersion: 1:3.5.9-1.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)",
+                "markdown": "**Vulnerability CVE-2026-84786**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | openssl-fips-provider  | 1:3.5.9-1.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/openssl-fips-provider@3.5.9-1.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026epoch=1\u0026upstream=openssl-3.5.9-1.el10_3.src.rpm"
+                ],
+                "security-severity": "5.9"
+              }
+            },
+            {
+              "id": "CVE-2026-84786-openssl-libs",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-84786 medium vulnerability for openssl-libs package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in OpenSSL. When a Transport Layer Security (TLS) client configured with DNS-based Authentication of Named Entities (DANE) processes an unusual combination of certificates and TLSA records, a null pointer dereference can occur. A remote attacker or malicious server can exploit this condition to crash the client application, resulting in a Denial of Service (DoS)."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-84786",
+              "help": {
+                "text": "Vulnerability CVE-2026-84786\nSeverity: medium\nPackage: openssl-libs\nVersion: 1:3.5.9-1.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)",
+                "markdown": "**Vulnerability CVE-2026-84786**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | openssl-libs  | 1:3.5.9-1.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-84786](https://access.redhat.com/security/cve/CVE-2026-84786)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/openssl-libs@3.5.9-1.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026epoch=1\u0026upstream=openssl-3.5.9-1.el10_3.src.rpm"
+                ],
+                "security-severity": "5.9"
+              }
+            },
+            {
               "id": "CVE-2026-119374-sqlite-libs",
               "name": "RpmMatcherExactIndirectMatch",
               "shortDescription": {
@@ -3304,6 +3304,48 @@
                   "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
                 ],
                 "security-severity": "7.8"
+              }
+            },
+            {
+              "id": "CVE-2026-1965-curl",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-1965 medium vulnerability for curl package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in curl. When an application uses libcurl to make multiple Negotiate-authenticated HTTP or HTTPS requests to the same server with different credentials, libcurl may incorrectly reuse an existing connection. This logical error can cause a subsequent request to be sent using the authentication of a previous user, leading to an authentication bypass."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-1965",
+              "help": {
+                "text": "Vulnerability CVE-2026-1965\nSeverity: medium\nPackage: curl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)",
+                "markdown": "**Vulnerability CVE-2026-1965**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | curl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/curl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "6.8"
+              }
+            },
+            {
+              "id": "CVE-2026-1965-libcurl",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-1965 medium vulnerability for libcurl package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in curl. When an application uses libcurl to make multiple Negotiate-authenticated HTTP or HTTPS requests to the same server with different credentials, libcurl may incorrectly reuse an existing connection. This logical error can cause a subsequent request to be sent using the authentication of a previous user, leading to an authentication bypass."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-1965",
+              "help": {
+                "text": "Vulnerability CVE-2026-1965\nSeverity: medium\nPackage: libcurl\nVersion: 8.12.1-6.el10\nFix Version: 0:8.12.1-9.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)",
+                "markdown": "**Vulnerability CVE-2026-1965**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | libcurl  | 8.12.1-6.el10  | 0:8.12.1-9.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-1965](https://access.redhat.com/security/cve/CVE-2026-1965)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "6.8"
               }
             },
             {
@@ -3475,24 +3517,24 @@
               }
             },
             {
-              "id": "CVE-2026-119378-sqlite-libs",
-              "name": "RpmMatcherExactIndirectMatch",
+              "id": "CVE-2026-4878-libcap",
+              "name": "RpmMatcherExactDirectMatch",
               "shortDescription": {
-                "text": "CVE-2026-119378 medium vulnerability for sqlite-libs package"
+                "text": "CVE-2026-4878 high vulnerability for libcap package"
               },
               "fullDescription": {
-                "text": "A flaw was found in SQLite. A use-after-free vulnerability in the R-Tree extension allows an attacker to cause a Denial of Service (DoS) by convincing a user or service to process a specially crafted database. By manipulating internal shadow tables used by the extension, the application improperly accesses previously freed memory during index operations, causing the process to crash."
+                "text": "A flaw was found in libcap. A local unprivileged user can exploit a Time-of-check-to-time-of-use (TOCTOU) race condition in the `cap_set_file()` function. This allows an attacker with write access to a parent directory to redirect file capability updates to an attacker-controlled file. By doing so, capabilities can be injected into or stripped from unintended executables, leading to privilege escalation."
               },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-119378",
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-4878",
               "help": {
-                "text": "Vulnerability CVE-2026-119378\nSeverity: medium\nPackage: sqlite-libs\nVersion: 3.46.1-6.el10_2\nFix Version: 0:3.46.1-7.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-119378](https://access.redhat.com/security/cve/CVE-2026-119378)",
-                "markdown": "**Vulnerability CVE-2026-119378**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | sqlite-libs  | 3.46.1-6.el10_2  | 0:3.46.1-7.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-119378](https://access.redhat.com/security/cve/CVE-2026-119378)  |\n"
+                "text": "Vulnerability CVE-2026-4878\nSeverity: high\nPackage: libcap\nVersion: 2.69-7.el10_1.1\nFix Version: 0:2.69-7.el10_2.1\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-4878](https://access.redhat.com/security/cve/CVE-2026-4878)",
+                "markdown": "**Vulnerability CVE-2026-4878**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| high  | libcap  | 2.69-7.el10_1.1  | 0:2.69-7.el10_2.1  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-4878](https://access.redhat.com/security/cve/CVE-2026-4878)  |\n"
               },
               "properties": {
                 "purls": [
-                  "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
+                  "pkg:rpm/rocky/libcap@2.69-7.el10_1.1?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=libcap-2.69-7.el10_1.1.src.rpm"
                 ],
-                "security-severity": "5.5"
+                "security-severity": "6.7"
               }
             },
             {
@@ -3533,6 +3575,27 @@
               "properties": {
                 "purls": [
                   "pkg:rpm/rocky/libcurl@8.12.1-6.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=curl-8.12.1-6.el10.src.rpm"
+                ],
+                "security-severity": "3.7"
+              }
+            },
+            {
+              "id": "CVE-2025-7039-glib2",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2025-7039 low vulnerability for glib2 package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in glib. An integer overflow during temporary file creation leads to an out-of-bounds memory access, allowing an attacker to potentially perform path traversal or access private temporary file content by creating symbolic links. This vulnerability allows a local attacker to manipulate file paths and access unauthorized data. The core issue stems from insufficient validation of file path lengths during temporary file operations."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2025-7039",
+              "help": {
+                "text": "Vulnerability CVE-2025-7039\nSeverity: low\nPackage: glib2\nVersion: 2.80.4-22.el10_3.23\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2025-7039](https://access.redhat.com/security/cve/CVE-2025-7039)",
+                "markdown": "**Vulnerability CVE-2025-7039**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | glib2  | 2.80.4-22.el10_3.23  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2025-7039](https://access.redhat.com/security/cve/CVE-2025-7039)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/glib2@2.80.4-22.el10_3.23?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glib2-2.80.4-22.el10_3.23.src.rpm"
                 ],
                 "security-severity": "3.7"
               }
@@ -3598,48 +3661,6 @@
                   "pkg:rpm/rocky/glib2@2.80.4-22.el10_3.23?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glib2-2.80.4-22.el10_3.23.src.rpm"
                 ],
                 "security-severity": "3.7"
-              }
-            },
-            {
-              "id": "CVE-2025-7039-glib2",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2025-7039 low vulnerability for glib2 package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in glib. An integer overflow during temporary file creation leads to an out-of-bounds memory access, allowing an attacker to potentially perform path traversal or access private temporary file content by creating symbolic links. This vulnerability allows a local attacker to manipulate file paths and access unauthorized data. The core issue stems from insufficient validation of file path lengths during temporary file operations."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2025-7039",
-              "help": {
-                "text": "Vulnerability CVE-2025-7039\nSeverity: low\nPackage: glib2\nVersion: 2.80.4-22.el10_3.23\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2025-7039](https://access.redhat.com/security/cve/CVE-2025-7039)",
-                "markdown": "**Vulnerability CVE-2025-7039**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | glib2  | 2.80.4-22.el10_3.23  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2025-7039](https://access.redhat.com/security/cve/CVE-2025-7039)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/glib2@2.80.4-22.el10_3.23?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glib2-2.80.4-22.el10_3.23.src.rpm"
-                ],
-                "security-severity": "3.7"
-              }
-            },
-            {
-              "id": "CVE-2026-4878-libcap",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-4878 high vulnerability for libcap package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in libcap. A local unprivileged user can exploit a Time-of-check-to-time-of-use (TOCTOU) race condition in the `cap_set_file()` function. This allows an attacker with write access to a parent directory to redirect file capability updates to an attacker-controlled file. By doing so, capabilities can be injected into or stripped from unintended executables, leading to privilege escalation."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-4878",
-              "help": {
-                "text": "Vulnerability CVE-2026-4878\nSeverity: high\nPackage: libcap\nVersion: 2.69-7.el10_1.1\nFix Version: 0:2.69-7.el10_2.1\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-4878](https://access.redhat.com/security/cve/CVE-2026-4878)",
-                "markdown": "**Vulnerability CVE-2026-4878**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| high  | libcap  | 2.69-7.el10_1.1  | 0:2.69-7.el10_2.1  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-4878](https://access.redhat.com/security/cve/CVE-2026-4878)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/libcap@2.69-7.el10_1.1?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=libcap-2.69-7.el10_1.1.src.rpm"
-                ],
-                "security-severity": "6.7"
               }
             },
             {
@@ -3724,27 +3745,6 @@
                   "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
                 ],
                 "security-severity": "5.5"
-              }
-            },
-            {
-              "id": "CVE-2026-119373-sqlite-libs",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-119373 high vulnerability for sqlite-libs package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in SQLite. A heap-based buffer overflow exists in the Full-Text Search 5 (FTS5) extension during the merging of prefix document lists. An attacker capable of inserting negative row identifiers into a configured table and executing a prefix search query can cause data to be written beyond allocated memory. This issue can lead to memory corruption, resulting in application crashes, a Denial of Service (DoS), or potentially arbitrary code execution."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-119373",
-              "help": {
-                "text": "Vulnerability CVE-2026-119373\nSeverity: high\nPackage: sqlite-libs\nVersion: 3.46.1-6.el10_2\nFix Version: 0:3.46.1-7.el10_3\nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-119373](https://access.redhat.com/security/cve/CVE-2026-119373)",
-                "markdown": "**Vulnerability CVE-2026-119373**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| high  | sqlite-libs  | 3.46.1-6.el10_2  | 0:3.46.1-7.el10_3  | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-119373](https://access.redhat.com/security/cve/CVE-2026-119373)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
-                ],
-                "security-severity": "7.0"
               }
             },
             {
@@ -4504,69 +4504,6 @@
               }
             },
             {
-              "id": "CVE-2026-89092-glibc",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-89092 medium vulnerability for glibc package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
-              "help": {
-                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
-                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/glibc@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
-                ],
-                "security-severity": "4.2"
-              }
-            },
-            {
-              "id": "CVE-2026-89092-glibc-common",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-89092 medium vulnerability for glibc-common package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
-              "help": {
-                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc-common\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
-                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc-common  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/glibc-common@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
-                ],
-                "security-severity": "4.2"
-              }
-            },
-            {
-              "id": "CVE-2026-89092-glibc-minimal-langpack",
-              "name": "RpmMatcherExactIndirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-89092 medium vulnerability for glibc-minimal-langpack package"
-              },
-              "fullDescription": {
-                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
-              "help": {
-                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc-minimal-langpack\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
-                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc-minimal-langpack  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/glibc-minimal-langpack@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
-                ],
-                "security-severity": "4.2"
-              }
-            },
-            {
               "id": "CVE-2026-82209-curl",
               "name": "RpmMatcherExactDirectMatch",
               "shortDescription": {
@@ -4648,6 +4585,69 @@
                   "pkg:rpm/rocky/libarchive@3.7.7-11.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=libarchive-3.7.7-11.el10_2.src.rpm"
                 ],
                 "security-severity": "5.5"
+              }
+            },
+            {
+              "id": "CVE-2026-89092-glibc",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-89092 medium vulnerability for glibc package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
+              "help": {
+                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
+                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/glibc@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
+                ],
+                "security-severity": "4.2"
+              }
+            },
+            {
+              "id": "CVE-2026-89092-glibc-common",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-89092 medium vulnerability for glibc-common package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
+              "help": {
+                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc-common\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
+                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc-common  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/glibc-common@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
+                ],
+                "security-severity": "4.2"
+              }
+            },
+            {
+              "id": "CVE-2026-89092-glibc-minimal-langpack",
+              "name": "RpmMatcherExactIndirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-89092 medium vulnerability for glibc-minimal-langpack package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in glibc, specifically within the nscd service. A remote attacker, operating a malicious Domain Name System (DNS) server, could send an overly large DNS response. This could trigger a stack overflow in the nscd service, causing it to crash and leading to degraded DNS resolution for the system. There is also a remote possibility of nscd cache corruption."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-89092",
+              "help": {
+                "text": "Vulnerability CVE-2026-89092\nSeverity: medium\nPackage: glibc-minimal-langpack\nVersion: 2.39-147.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)",
+                "markdown": "**Vulnerability CVE-2026-89092**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | glibc-minimal-langpack  | 2.39-147.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-89092](https://access.redhat.com/security/cve/CVE-2026-89092)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/glibc-minimal-langpack@2.39-147.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=glibc-2.39-147.el10_3.src.rpm"
+                ],
+                "security-severity": "4.2"
               }
             },
             {
@@ -4756,27 +4756,6 @@
               }
             },
             {
-              "id": "CVE-2026-95520-rpm",
-              "name": "RpmMatcherExactDirectMatch",
-              "shortDescription": {
-                "text": "CVE-2026-95520 medium vulnerability for rpm package"
-              },
-              "fullDescription": {
-                "text": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is 0xFFFFFFFFFFFFFFFF causes an integer overflow in iterReadArchiveNext() that shrinks a buffer allocation to one byte, after which the payload's independently-controlled cpio filesize field is used to write attacker-controlled data past the end of that allocation. This is reachable via rpm2cpio, rpm2archive, and rpm -qlvp on an  untrusted package."
-              },
-              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-95520",
-              "help": {
-                "text": "Vulnerability CVE-2026-95520\nSeverity: medium\nPackage: rpm\nVersion: 4.19.1.1-29.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-95520](https://access.redhat.com/security/cve/CVE-2026-95520)",
-                "markdown": "**Vulnerability CVE-2026-95520**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | rpm  | 4.19.1.1-29.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-95520](https://access.redhat.com/security/cve/CVE-2026-95520)  |\n"
-              },
-              "properties": {
-                "purls": [
-                  "pkg:rpm/rocky/rpm@4.19.1.1-29.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=rpm-4.19.1.1-29.el10_3.src.rpm"
-                ],
-                "security-severity": "7.1"
-              }
-            },
-            {
               "id": "CVE-2026-103242-rpm-libs",
               "name": "RpmMatcherExactIndirectMatch",
               "shortDescription": {
@@ -4793,6 +4772,27 @@
               "properties": {
                 "purls": [
                   "pkg:rpm/rocky/rpm-libs@4.19.1.1-29.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=rpm-4.19.1.1-29.el10_3.src.rpm"
+                ],
+                "security-severity": "7.1"
+              }
+            },
+            {
+              "id": "CVE-2026-95520-rpm",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-95520 medium vulnerability for rpm package"
+              },
+              "fullDescription": {
+                "text": "A heap-based buffer overflow flaw was found in rpm. Parsing a symlink entry in an untrusted RPM package whose declared RPMTAG_LONGFILESIZES value is 0xFFFFFFFFFFFFFFFF causes an integer overflow in iterReadArchiveNext() that shrinks a buffer allocation to one byte, after which the payload's independently-controlled cpio filesize field is used to write attacker-controlled data past the end of that allocation. This is reachable via rpm2cpio, rpm2archive, and rpm -qlvp on an  untrusted package."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-95520",
+              "help": {
+                "text": "Vulnerability CVE-2026-95520\nSeverity: medium\nPackage: rpm\nVersion: 4.19.1.1-29.el10_3\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-95520](https://access.redhat.com/security/cve/CVE-2026-95520)",
+                "markdown": "**Vulnerability CVE-2026-95520**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| medium  | rpm  | 4.19.1.1-29.el10_3  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-95520](https://access.redhat.com/security/cve/CVE-2026-95520)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/rpm@4.19.1.1-29.el10_3?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=rpm-4.19.1.1-29.el10_3.src.rpm"
                 ],
                 "security-severity": "7.1"
               }
@@ -5864,6 +5864,48 @@
               "properties": {
                 "purls": [
                   "pkg:rpm/rocky/sqlite-libs@3.46.1-6.el10_2?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=sqlite-3.46.1-6.el10_2.src.rpm"
+                ],
+                "security-severity": "2.5"
+              }
+            },
+            {
+              "id": "CVE-2026-18743-popt",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-18743 low vulnerability for popt package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in popt. This vulnerability allows an attacker to provide specially crafted configuration content to a host, which, when loaded, can lead to a small memory corruption issue. This occurs because of an error in how the `poptConfigFileToString` function reallocates memory for buffers. Successful exploitation could result in heap metadata corruption, potentially causing the affected process to become unavailable (denial of service)."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-18743",
+              "help": {
+                "text": "Vulnerability CVE-2026-18743\nSeverity: low\nPackage: popt\nVersion: 1.19-8.el10\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-18743](https://access.redhat.com/security/cve/CVE-2026-18743)",
+                "markdown": "**Vulnerability CVE-2026-18743**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | popt  | 1.19-8.el10  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-18743](https://access.redhat.com/security/cve/CVE-2026-18743)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/popt@1.19-8.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=popt-1.19-8.el10.src.rpm"
+                ],
+                "security-severity": "2.5"
+              }
+            },
+            {
+              "id": "CVE-2026-18739-popt",
+              "name": "RpmMatcherExactDirectMatch",
+              "shortDescription": {
+                "text": "CVE-2026-18739 low vulnerability for popt package"
+              },
+              "fullDescription": {
+                "text": "A flaw was found in popt, a command-line option parsing library. An off-by-one error in the poptStuffArgs function, when repeatedly called by a host application or through deep alias nesting, can lead to corruption of internal program data. This corruption could potentially enable a local attacker to execute arbitrary code if the host application then unsafely processes the altered data."
+              },
+              "helpUri": "https://access.redhat.com/security/cve/CVE-2026-18739",
+              "help": {
+                "text": "Vulnerability CVE-2026-18739\nSeverity: low\nPackage: popt\nVersion: 1.19-8.el10\nFix Version: \nType: rpm\nLocation: /usr/lib/sysimage/rpm/rpmdb.sqlite\nData Namespace: redhat:distro:redhat:10\nLink: [CVE-2026-18739](https://access.redhat.com/security/cve/CVE-2026-18739)",
+                "markdown": "**Vulnerability CVE-2026-18739**\n| Severity | Package | Version | Fix Version | Type | Location | Data Namespace | Link |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| low  | popt  | 1.19-8.el10  |   | rpm  | /usr/lib/sysimage/rpm/rpmdb.sqlite  | redhat:distro:redhat:10  | [CVE-2026-18739](https://access.redhat.com/security/cve/CVE-2026-18739)  |\n"
+              },
+              "properties": {
+                "purls": [
+                  "pkg:rpm/rocky/popt@1.19-8.el10?arch=x86_64\u0026distro=rocky-10.3\u0026upstream=popt-1.19-8.el10.src.rpm"
                 ],
                 "security-severity": "2.5"
               }
@@ -8743,41 +8785,6 @@
           }
         },
         {
-          "ruleId": "CVE-2026-87864-curl",
-          "level": "note",
-          "message": {
-            "text": "A low vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
-          }
-        },
-        {
           "ruleId": "CVE-2026-87863-libcurl",
           "level": "note",
           "message": {
@@ -8813,10 +8820,115 @@
           }
         },
         {
+          "ruleId": "CVE-2026-87864-curl",
+          "level": "note",
+          "message": {
+            "text": "A low vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
+          }
+        },
+        {
           "ruleId": "CVE-2026-87864-libcurl",
           "level": "note",
           "message": {
             "text": "A low vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-3783-curl",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-3783-libcurl",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
           },
           "locations": [
             {
@@ -8988,7 +9100,7 @@
           }
         },
         {
-          "ruleId": "CVE-2026-3783-curl",
+          "ruleId": "CVE-2026-3784-curl",
           "level": "warning",
           "message": {
             "text": "A medium vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
@@ -9023,7 +9135,7 @@
           }
         },
         {
-          "ruleId": "CVE-2026-3783-libcurl",
+          "ruleId": "CVE-2026-3784-libcurl",
           "level": "warning",
           "message": {
             "text": "A medium vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
@@ -9093,10 +9205,10 @@
           }
         },
         {
-          "ruleId": "CVE-2026-3784-curl",
+          "ruleId": "CVE-2026-119378-sqlite-libs",
           "level": "warning",
           "message": {
-            "text": "A medium vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+            "text": "A medium vulnerability in rpm package: sqlite-libs, version 3.46.1-6.el10_2 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
           },
           "locations": [
             {
@@ -9124,42 +9236,7 @@
             }
           ],
           "partialFingerprints": {
-            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-3784-libcurl",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
+            "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
           }
         },
         {
@@ -9895,6 +9972,41 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-119373-sqlite-libs",
+          "level": "error",
+          "message": {
+            "text": "A high vulnerability in rpm package: sqlite-libs, version 3.46.1-6.el10_2 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
           }
         },
         {
@@ -11053,76 +11165,6 @@
           }
         },
         {
-          "ruleId": "CVE-2026-84786-openssl-fips-provider",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: openssl-fips-provider, version 1:3.5.9-1.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "39df1eb8b6b073a1488011bc2b5f10a3ba91283773876a1fc9b3c5db418b254c:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-84786-openssl-libs",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: openssl-libs, version 1:3.5.9-1.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "db1e4369f80d1711c81517da0cc0ea24ce55ec1d4820b8d76600e5e5385b4137:1"
-          }
-        },
-        {
           "ruleId": "CVE-2026-121482-openssl-fips-provider",
           "level": "warning",
           "message": {
@@ -11190,76 +11232,6 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "db1e4369f80d1711c81517da0cc0ea24ce55ec1d4820b8d76600e5e5385b4137:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-1965-curl",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-1965-libcurl",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
           }
         },
         {
@@ -11333,6 +11305,76 @@
           }
         },
         {
+          "ruleId": "CVE-2026-84786-openssl-fips-provider",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: openssl-fips-provider, version 1:3.5.9-1.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "39df1eb8b6b073a1488011bc2b5f10a3ba91283773876a1fc9b3c5db418b254c:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-84786-openssl-libs",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: openssl-libs, version 1:3.5.9-1.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "db1e4369f80d1711c81517da0cc0ea24ce55ec1d4820b8d76600e5e5385b4137:1"
+          }
+        },
+        {
           "ruleId": "CVE-2026-119374-sqlite-libs",
           "level": "error",
           "message": {
@@ -11365,6 +11407,76 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-1965-curl",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: curl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "ea96319806ea1855d6e097fc8aee3a6f8e79b9bb27396f97505e67a144fffdcd:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-1965-libcurl",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: libcurl, version 8.12.1-6.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
           }
         },
         {
@@ -11648,10 +11760,10 @@
           }
         },
         {
-          "ruleId": "CVE-2026-119378-sqlite-libs",
-          "level": "warning",
+          "ruleId": "CVE-2026-4878-libcap",
+          "level": "error",
           "message": {
-            "text": "A medium vulnerability in rpm package: sqlite-libs, version 3.46.1-6.el10_2 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+            "text": "A high vulnerability in rpm package: libcap, version 2.69-7.el10_1.1 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
           },
           "locations": [
             {
@@ -11679,7 +11791,7 @@
             }
           ],
           "partialFingerprints": {
-            "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
+            "primaryLocationLineHash": "2aa4856265c4b217335b964286476997aac497dac6775589c5868a7a34738953:1"
           }
         },
         {
@@ -11750,6 +11862,41 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "08cda9ed3350ad646d741e6ebb941518027782136ce4f03e12d1b4cd61401c92:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2025-7039-glib2",
+          "level": "note",
+          "message": {
+            "text": "A low vulnerability in rpm package: glib2, version 2.80.4-22.el10_3.23 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "8b145b40e9c728f8682b211842f844b121688f672e14c251c5609a9c9ffab2b1:1"
           }
         },
         {
@@ -11855,76 +12002,6 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "8b145b40e9c728f8682b211842f844b121688f672e14c251c5609a9c9ffab2b1:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2025-7039-glib2",
-          "level": "note",
-          "message": {
-            "text": "A low vulnerability in rpm package: glib2, version 2.80.4-22.el10_3.23 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "8b145b40e9c728f8682b211842f844b121688f672e14c251c5609a9c9ffab2b1:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-4878-libcap",
-          "level": "error",
-          "message": {
-            "text": "A high vulnerability in rpm package: libcap, version 2.69-7.el10_1.1 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "2aa4856265c4b217335b964286476997aac497dac6775589c5868a7a34738953:1"
           }
         },
         {
@@ -12037,41 +12114,6 @@
           "level": "warning",
           "message": {
             "text": "A medium vulnerability in rpm package: sqlite-libs, version 3.46.1-6.el10_2 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-119373-sqlite-libs",
-          "level": "error",
-          "message": {
-            "text": "A high vulnerability in rpm package: sqlite-libs, version 3.46.1-6.el10_2 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
           },
           "locations": [
             {
@@ -13363,111 +13405,6 @@
           }
         },
         {
-          "ruleId": "CVE-2026-89092-glibc",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: glibc, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "91b844ce812fb835bf86e31fc73c5e3cf60925178351adf0820005aa53423884:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-89092-glibc-common",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: glibc-common, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "729b64128a87079d93880bfce5cb821c32b7c4a3b2fe80000ff2c502b5049b32:1"
-          }
-        },
-        {
-          "ruleId": "CVE-2026-89092-glibc-minimal-langpack",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: glibc-minimal-langpack, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "e1b4e61210291c8dfc82c1db6d05d78886ff2743a6890fd108b9cf51d8c8d54e:1"
-          }
-        },
-        {
           "ruleId": "CVE-2026-82209-curl",
           "level": "note",
           "message": {
@@ -13605,6 +13542,111 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "a66141e65c4f4b896d2c9c11062feae0670dcb77547184060b9e4eee2091134c:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-89092-glibc",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: glibc, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "91b844ce812fb835bf86e31fc73c5e3cf60925178351adf0820005aa53423884:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-89092-glibc-common",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: glibc-common, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "729b64128a87079d93880bfce5cb821c32b7c4a3b2fe80000ff2c502b5049b32:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-89092-glibc-minimal-langpack",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: glibc-minimal-langpack, version 2.39-147.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "e1b4e61210291c8dfc82c1db6d05d78886ff2743a6890fd108b9cf51d8c8d54e:1"
           }
         },
         {
@@ -13783,41 +13825,6 @@
           }
         },
         {
-          "ruleId": "CVE-2026-95520-rpm",
-          "level": "warning",
-          "message": {
-            "text": "A medium vulnerability in rpm package: rpm, version 4.19.1.1-29.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endLine": 1,
-                  "endColumn": 1
-                }
-              },
-              "logicalLocations": [
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                },
-                {
-                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
-                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
-                }
-              ]
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "a974acd4a75452544ec8a37ccf15ecb371673ddf1f501bb16bb9c18c7cc6539b:1"
-          }
-        },
-        {
           "ruleId": "CVE-2026-103242-rpm-libs",
           "level": "warning",
           "message": {
@@ -13850,6 +13857,41 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "777d9f580df68334038f6c5664b857c190e986bebafec5ff0dc9527f8a47c4b0:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-95520-rpm",
+          "level": "warning",
+          "message": {
+            "text": "A medium vulnerability in rpm package: rpm, version 4.19.1.1-29.el10_3 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "a974acd4a75452544ec8a37ccf15ecb371673ddf1f501bb16bb9c18c7cc6539b:1"
           }
         },
         {
@@ -15607,6 +15649,76 @@
           ],
           "partialFingerprints": {
             "primaryLocationLineHash": "1bf993b659e2dbe2e7247cb88a37813b084439bff724817627fb089cb75ca2f9:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-18743-popt",
+          "level": "note",
+          "message": {
+            "text": "A low vulnerability in rpm package: popt, version 1.19-8.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "4b8c896303c4918480a37abb99f0cc24a768f33295f3362016d48e2d1a173d8e:1"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-18739-popt",
+          "level": "note",
+          "message": {
+            "text": "A low vulnerability in rpm package: popt, version 1.19-8.el10 was found in image ghcr.io/anchorlayer/rocky-10:latest at: /usr/lib/sysimage/rpm/rpmdb.sqlite"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rocky-10//usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:4e878c064e9cb97262d5371ac6fbbed1e09b56b1ea1659cf408905b647c8811e:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                },
+                {
+                  "name": "/usr/lib/sysimage/rpm/rpmdb.sqlite",
+                  "fullyQualifiedName": "ghcr.io/anchorlayer/rocky-10:latest@sha256:f440f08bcf728bf867068cf3ce97784971222fcbb6c935f388715c20e4be8eba:/usr/lib/sysimage/rpm/rpmdb.sqlite"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "4b8c896303c4918480a37abb99f0cc24a768f33295f3362016d48e2d1a173d8e:1"
           }
         }
       ]
